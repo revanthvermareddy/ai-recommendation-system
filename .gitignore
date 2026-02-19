@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# ChromaDB persistent storage
+chroma_db/
+
+# Reference transcripts
+transcript/
