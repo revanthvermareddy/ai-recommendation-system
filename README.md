@@ -85,5 +85,4 @@ uv run main.py --server
 ├── server.py        # FastAPI REST API
 ├── data.py          # Sample food items & order history
 ├── pyproject.toml   # Dependencies
-└── transcript/      # Reference materials
 ```
